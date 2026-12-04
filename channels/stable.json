@@ -1,31 +1,31 @@
 {
-  "version": "0.2.0",
-  "notes": "TruckLoad v0.2.0",
-  "pub_date": "2026-12-04T09:25:27.054Z",
+  "version": "0.2.1",
+  "notes": "TruckLoad v0.2.1",
+  "pub_date": "2026-12-04T10:32:21.683Z",
   "platforms": {
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1V3TE84S3l1VW5HWWthT291Q2cwQUd4eWZDSTJCRFVlWTF0bklEeVFBaTZ3MEs2YnU2NEZtbnNnK0Q4T0xEQ3J0NUNhUk1ObmN1R2JZZmtjZktUdUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc1OTA4CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMApQa0xsa2srQ0YybXc0T1NJUWozemxnSjV0RGNrbzNlRW9UM2ZWS2RQY09qOHVKZmJqVVNtUEJXYWN0NFUvMnF1ZWR6Y1B1UUw2dllkVjN6L1prS3VDQT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_x64.app.tar.gz"
-    },
-    "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1V3TE84S3l1VW5HWWthT291Q2cwQUd4eWZDSTJCRFVlWTF0bklEeVFBaTZ3MEs2YnU2NEZtbnNnK0Q4T0xEQ3J0NUNhUk1ObmN1R2JZZmtjZktUdUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc1OTA4CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMApQa0xsa2srQ0YybXc0T1NJUWozemxnSjV0RGNrbzNlRW9UM2ZWS2RQY09qOHVKZmJqVVNtUEJXYWN0NFUvMnF1ZWR6Y1B1UUw2dllkVjN6L1prS3VDQT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_x64.app.tar.gz"
-    },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1c1QVdZaGtJbERtRlhDVm9NTk1ZbmYwL3JESTdnOWxkNlJScEUxLyttUkpnNkhDdUltU3dXaG9EWmJLdVVIWGI4QjdnbHZNNFZOMGNNRWNVR1FIU1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc1OTI0CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMAp1dVFrTVJuZkhJRTBuc3dyM0ZRMGxVNklieTJDMThPTHF1UjVGMEx4RGZDVHZVbitqVHlvNGdaWlN0NWNWVFoxaDFzeXZNbllHYmFhcHV3eHNwb05EUT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1V5eXVYTm81eXNZclZoMGVTMzVUMUV6UnJVT3lXUWFsUkVCMjBERU5Vc2FxaTJvY21WVVF5T2JOWkM1UzZPMEloa3hMb0lZcDZSQmVZY2dIUEpzS3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMDQ1CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQpwTWg3T3lPdkdKWFdVRU5oKzBKaFRrY0FaNEtna2M4V1Fqc3FQMG00TW16d2ViaVZleDZmK2RsYzloNVlPNUtQaUdtL1lUd3Y0cEM3cWlwdVo2WVJDZz09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1c1QVdZaGtJbERtRlhDVm9NTk1ZbmYwL3JESTdnOWxkNlJScEUxLyttUkpnNkhDdUltU3dXaG9EWmJLdVVIWGI4QjdnbHZNNFZOMGNNRWNVR1FIU1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc1OTI0CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMAp1dVFrTVJuZkhJRTBuc3dyM0ZRMGxVNklieTJDMThPTHF1UjVGMEx4RGZDVHZVbitqVHlvNGdaWlN0NWNWVFoxaDFzeXZNbllHYmFhcHV3eHNwb05EUT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1V5eXVYTm81eXNZclZoMGVTMzVUMUV6UnJVT3lXUWFsUkVCMjBERU5Vc2FxaTJvY21WVVF5T2JOWkM1UzZPMEloa3hMb0lZcDZSQmVZY2dIUEpzS3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMDQ1CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQpwTWg3T3lPdkdKWFdVRU5oKzBKaFRrY0FaNEtna2M4V1Fqc3FQMG00TW16d2ViaVZleDZmK2RsYzloNVlPNUtQaUdtL1lUd3Y0cEM3cWlwdVo2WVJDZz09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1R6YzdWZERyN1BpRUNpVHNHMktuZ3NoS2M1R2tmaEtrVzBtUlRPVVRBdlU0ZU5LOGNTWHAxMzZiNEY5cW9PUDFxczhqcVBOTks0TUJBRUVlSkFROUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMDQ5CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQphRG9LR2pCOFgrNVVwV0psSDJudmJRVm1TTkNiaS8zWXN5VUxSei9DbXlZRW1lM0kyRUUyNk5adWVoK284S1RGeE93b0Q2dUdNTjUyWTJHSWtNaGJCdz09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1R6YzdWZERyN1BpRUNpVHNHMktuZ3NoS2M1R2tmaEtrVzBtUlRPVVRBdlU0ZU5LOGNTWHAxMzZiNEY5cW9PUDFxczhqcVBOTks0TUJBRUVlSkFROUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMDQ5CWZpbGU6VHJ1Y2tMb2FkLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQphRG9LR2pCOFgrNVVwV0psSDJudmJRVm1TTkNiaS8zWXN5VUxSei9DbXlZRW1lM0kyRUUyNk5adWVoK284S1RGeE93b0Q2dUdNTjUyWTJHSWtNaGJCdz09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_x64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1owTUZyOHNyMFZmMVQ4a1gxb05ZR3ZLcncycVgyU1YxaHdYNUgxSmxXeXpVMVdWck5ZQTBXTnVnWFZpMVNTWWZhbmlreHp6U3pMaWhPczBkWmVJR0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2MzIzCWZpbGU6VHJ1Y2tMb2FkXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApQcmJmeEN3cTZMa3p1Ukcxa1FGWFIxUTRydmxBb3pTQkUwblg2b2V3OVNLOENPZ3lqVmMzdUpMV0p4R2FFVitaM0lGVUIxcG0yS0lsa0h6ZHl4RUlBQT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1ovTTFTc214WjNNdmlOcnpoZU8vNjdIYndHV09EZGwvdExuKzYzQkpoNytYTHVudWgwZDhtamlIQjY1Ky9XSGcvNS9UQTJLZUs3K2xkbGIvZHl6NWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMzM4CWZpbGU6VHJ1Y2tMb2FkXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQp6bFl1b2N4eE1xV3BwQkFhRW9oYkgyd0RCeEhtYzAwR3Fla0lLNDZsdG1TbDNTaThlOW4vL1JDTE1GdjA1ZTRuY3NKTHkrdDZSRCs3eCt0U3h1RmFCUT09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_0.2.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1owTUZyOHNyMFZmMVQ4a1gxb05ZR3ZLcncycVgyU1YxaHdYNUgxSmxXeXpVMVdWck5ZQTBXTnVnWFZpMVNTWWZhbmlreHp6U3pMaWhPczBkWmVJR0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2MzIzCWZpbGU6VHJ1Y2tMb2FkXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApQcmJmeEN3cTZMa3p1Ukcxa1FGWFIxUTRydmxBb3pTQkUwblg2b2V3OVNLOENPZ3lqVmMzdUpMV0p4R2FFVitaM0lGVUIxcG0yS0lsa0h6ZHl4RUlBQT09Cg==",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.0/TruckLoad_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1ovTTFTc214WjNNdmlOcnpoZU8vNjdIYndHV09EZGwvdExuKzYzQkpoNytYTHVudWgwZDhtamlIQjY1Ky9XSGcvNS9UQTJLZUs3K2xkbGIvZHl6NWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMzM4CWZpbGU6VHJ1Y2tMb2FkXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQp6bFl1b2N4eE1xV3BwQkFhRW9oYkgyd0RCeEhtYzAwR3Fla0lLNDZsdG1TbDNTaThlOW4vL1JDTE1GdjA1ZTRuY3NKTHkrdDZSRCs3eCt0U3h1RmFCUT09Cg==",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.1/TruckLoad_0.2.1_x64-setup.exe"
     }
   }
 }
