@@ -1,31 +1,31 @@
 {
-  "version": "0.2.4",
-  "notes": "LogAIst Route v0.2.4",
-  "pub_date": "2026-12-09T09:16:53.215Z",
+  "version": "0.2.5",
+  "notes": "LogAIst Route v0.2.5",
+  "pub_date": "2026-12-09T10:24:12.922Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2IrU1ZzRU5PU1NVV0tTVWdBTUdOR2QxRnRvVVRmWURhRnRhbTgvWThWZlMyamtFRWp3am8yMGhaSHlZdFRzbytUUFVmTHFodUczeXQ2U3ZCSnZqaWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3MzczCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQKempHSWxzT0VXWWNpUTYxNnRyYzNMVHBLekxRWHBaWVk4N2lCM3NXc0ZORFZYRCt6YU4xNVBJeCt4VmdNZkVPYXhZOWgwTTdTNFIwOGFyS2xQS1lnQ3c9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_aarch64.app.tar.gz"
-    },
-    "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2IrU1ZzRU5PU1NVV0tTVWdBTUdOR2QxRnRvVVRmWURhRnRhbTgvWThWZlMyamtFRWp3am8yMGhaSHlZdFRzbytUUFVmTHFodUczeXQ2U3ZCSnZqaWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3MzczCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQKempHSWxzT0VXWWNpUTYxNnRyYzNMVHBLekxRWHBaWVk4N2lCM3NXc0ZORFZYRCt6YU4xNVBJeCt4VmdNZkVPYXhZOWgwTTdTNFIwOGFyS2xQS1lnQ3c9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_aarch64.app.tar.gz"
-    },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2ZoSzVWNDNPeW9FY1BJQzFVMXNFUG5SbFIyQ1dCSkcxMStCT2xua2FiNEJRQmYxSzdENDgxSkJhaHk3S2dLaDVFU2JNQmUxZU5GQ0lYZ01wL0FWRXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3Mzg1CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQKSHpxTkZGTWFXWXo2U2hxUUppeDdZVTZzaFRRNDl3ci93aVR3QURISWVpZGFiR2Y4Q0gvVnQvWkdnSlhQVjFGb1Y4aFltaisyOWUyTjRNYlFKRTFxQXc9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1p2WXRIY2dnL1B0TnJvSlR2RmRpTjk1NGlHMlk0V3BZcEE1cDBiRmhFTVlibXFOUFZrTlZLSU10UnFEMDk3SHdzSnVjZk9XcFFuQXVMRTdSTG5lbFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwNjMwCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKQ0JCRythODhML3M1bEJCK29VeE8wSXRGN1ZaZklsOUg0bTRHV2FoUEQxazNCa2g3S0dKRmxwenpFUVNEQkNHL3pEK0o5QmFEZ1NDU3pIL3RwYmRuQ3c9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_x64.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2ZoSzVWNDNPeW9FY1BJQzFVMXNFUG5SbFIyQ1dCSkcxMStCT2xua2FiNEJRQmYxSzdENDgxSkJhaHk3S2dLaDVFU2JNQmUxZU5GQ0lYZ01wL0FWRXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3Mzg1CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQKSHpxTkZGTWFXWXo2U2hxUUppeDdZVTZzaFRRNDl3ci93aVR3QURISWVpZGFiR2Y4Q0gvVnQvWkdnSlhQVjFGb1Y4aFltaisyOWUyTjRNYlFKRTFxQXc9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1p2WXRIY2dnL1B0TnJvSlR2RmRpTjk1NGlHMlk0V3BZcEE1cDBiRmhFTVlibXFOUFZrTlZLSU10UnFEMDk3SHdzSnVjZk9XcFFuQXVMRTdSTG5lbFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwNjMwCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKQ0JCRythODhML3M1bEJCK29VeE8wSXRGN1ZaZklsOUg0bTRHV2FoUEQxazNCa2g3S0dKRmxwenpFUVNEQkNHL3pEK0o5QmFEZ1NDU3pIL3RwYmRuQ3c9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_x64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1dwa2w5SnQxd0swQVJqMXhTN3RzY2xiOVd3MTlJa09GOVpKdVpYQmRNVWsrSkJ6dFhUdVVNWXlKRFFaR3Y3MGIyeDdiRW9oNlJjY05WcDI2OWVVQ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3ODEwCWZpbGU6TG9nQUlzdCBSb3V0ZV8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKdVFBdzRZZk9aenlZY0QvcUUzdTVTWjNpMWRWL2F0MVB6eU52U3Y4WDB0ZGVMS1pCdmZQS1d2RUNGNU1oRFp2eEJiMnM4NlVIbHkwMlgwbDFyUEhTREE9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_0.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1ltLysvNEQvaXg5TW8yQXBMWHNBRHlWaEpKRUVNeDBDZHhKdkU4RXVuZEZRVFBLdmNYcTZQN2Qrc1RxbCswbFVBaFBVanZtU2Y3c1ZQUDZQeU9EQlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwNzU5CWZpbGU6TG9nQUlzdCBSb3V0ZV8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKaS83V3lGUDd1QUMvaGQ3T2t4bjAybDJrMEJsNHVGSEdlMk5xSUVkOUpLczdaMlJUUkZMTE03VXhYY0xoUzBHeXlJL3c3azhhYlB3TTkySHArUXNWQ1E9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_0.2.5_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1dwa2w5SnQxd0swQVJqMXhTN3RzY2xiOVd3MTlJa09GOVpKdVpYQmRNVWsrSkJ6dFhUdVVNWXlKRFFaR3Y3MGIyeDdiRW9oNlJjY05WcDI2OWVVQ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3ODEwCWZpbGU6TG9nQUlzdCBSb3V0ZV8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKdVFBdzRZZk9aenlZY0QvcUUzdTVTWjNpMWRWL2F0MVB6eU52U3Y4WDB0ZGVMS1pCdmZQS1d2RUNGNU1oRFp2eEJiMnM4NlVIbHkwMlgwbDFyUEhTREE9PQo=",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.4/LogAIst.Route_0.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1ltLysvNEQvaXg5TW8yQXBMWHNBRHlWaEpKRUVNeDBDZHhKdkU4RXVuZEZRVFBLdmNYcTZQN2Qrc1RxbCswbFVBaFBVanZtU2Y3c1ZQUDZQeU9EQlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEwNzU5CWZpbGU6TG9nQUlzdCBSb3V0ZV8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKaS83V3lGUDd1QUMvaGQ3T2t4bjAybDJrMEJsNHVGSEdlMk5xSUVkOUpLczdaMlJUUkZMTE03VXhYY0xoUzBHeXlJL3c3azhhYlB3TTkySHArUXNWQ1E9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_0.2.5_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1crNVBnYTdGa3FBUExTc0hVaDBHV3duQktBYTZQTU1jbmJ6d2w5R00waDZwV0k1WXRlMHFuQkYvb29sL1c5bWxwUTNLbnM2dzlrOXo3M1BoRFpkb3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExODQ4CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKNUlOb0srRFgzYXFUNUd2dW5ZMk13cGxBbVMwU2Q5ZlZaWTZCdmlielNrei9TYUh5Uk1qYmxaNG5uKytmNmFibUpSTk1qNjBsMkRmY0pZclcwYXZYQVE9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1crNVBnYTdGa3FBUExTc0hVaDBHV3duQktBYTZQTU1jbmJ6d2w5R00waDZwV0k1WXRlMHFuQkYvb29sL1c5bWxwUTNLbnM2dzlrOXo3M1BoRFpkb3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExODQ4CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKNUlOb0srRFgzYXFUNUd2dW5ZMk13cGxBbVMwU2Q5ZlZaWTZCdmlielNrei9TYUh5Uk1qYmxaNG5uKytmNmFibUpSTk1qNjBsMkRmY0pZclcwYXZYQVE9PQo=",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.5/LogAIst.Route_aarch64.app.tar.gz"
     }
   }
 }
