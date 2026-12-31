@@ -1,15 +1,15 @@
 {
-  "version": "0.2.49",
-  "notes": "LogAIst Route v0.2.49",
-  "pub_date": "2026-12-31T10:15:34.504Z",
+  "version": "0.2.50",
+  "notes": "LogAIst Route v0.2.50",
+  "pub_date": "2026-12-31T10:35:42.481Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1pUWm9tUlVza0VBR0hYRU52UmVnYVhVL2ZhdCsxMFk4QWNXWk5DWGNMRi8xcEVpaFZPdklIUUVJUXlrK2NKQ3Y4ZmFodUI3RnZmVHJSSVdsTUgydWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEyMTM0CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQ5CnhSVVVHNHAxQzB0K3FNQWhpUUZmQTRqV29CbEhVZU96YTk1bHl0U1JJL2hFUlZVVE1uS0xJTXhsempEd3Q2ZklpMDRRcWd1cUs0MXE0cXhmVVgyWUJnPT0K",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.49/LogAIst.Route_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2I4V1NZd2hXajlwUmozVFZvOXFTY0FNdnBiZmxsRW9LVGVRem4yOEpNdzgxVmtZZS84a1R1eTdqTFFRSmFXTCtrd25qUHBiNDJZR3Y2a0UyRVEySUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEzMzQyCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUwCkEzMlZPODVseERKejdDaWJuejFuZEhxS1dHajlHWlpaWHJsbURzQ2pVdmY3TnFSZm1aeWxJb1lrYllsSTh1WXUyS1pEUjJOZVlKbi8yYkhGbGJHTUN3PT0K",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.50/LogAIst.Route_x64.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza1pUWm9tUlVza0VBR0hYRU52UmVnYVhVL2ZhdCsxMFk4QWNXWk5DWGNMRi8xcEVpaFZPdklIUUVJUXlrK2NKQ3Y4ZmFodUI3RnZmVHJSSVdsTUgydWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEyMTM0CWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQ5CnhSVVVHNHAxQzB0K3FNQWhpUUZmQTRqV29CbEhVZU96YTk1bHl0U1JJL2hFUlZVVE1uS0xJTXhsempEd3Q2ZklpMDRRcWd1cUs0MXE0cXhmVVgyWUJnPT0K",
-      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.49/LogAIst.Route_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTczBNUXBkcmoza2I4V1NZd2hXajlwUmozVFZvOXFTY0FNdnBiZmxsRW9LVGVRem4yOEpNdzgxVmtZZS84a1R1eTdqTFFRSmFXTCtrd25qUHBiNDJZR3Y2a0UyRVEySUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEzMzQyCWZpbGU6TG9nQUlzdCBSb3V0ZS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUwCkEzMlZPODVseERKejdDaWJuejFuZEhxS1dHajlHWlpaWHJsbURzQ2pVdmY3TnFSZm1aeWxJb1lrYllsSTh1WXUyS1pEUjJOZVlKbi8yYkhGbGJHTUN3PT0K",
+      "url": "https://github.com/mathnet2003-ai/truckload-updates/releases/download/v0.2.50/LogAIst.Route_x64.app.tar.gz"
     }
   }
 }
